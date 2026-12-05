@@ -96,7 +96,7 @@ public class ClubServiceTests
         Assert.True(result.VisitReserved);
         Assert.Equal(600m, result.Price.BasePrice);
         Assert.Equal(20, result.Price.DiscountPercent);
-        Assert.Equal(999m, result.Price.FinalPrice); // Intentional regression test check
+        Assert.Equal(480m, result.Price.FinalPrice);
         Assert.Equal(4, membership.RemainingVisits);
         Assert.Equal(1, membership.ReservedVisits);
 
