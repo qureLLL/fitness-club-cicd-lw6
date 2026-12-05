@@ -1,0 +1,54 @@
+name: CI/CD — Build, Test & Deploy to Railway
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    name: Build & Unit Tests (Regression Gate)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Restore dependencies
+        run: dotnet restore FitnessClub.sln
+
+      - name: Build (Release)
+        run: dotnet build FitnessClub.sln --configuration Release --no-restore
+
+      - name: Run Unit Tests (xUnit + Moq)
+        run: dotnet test FitnessClub.UnitTests/FitnessClub.UnitTests.csproj --configuration Release --no-build --verbosity normal
+
+  deploy:
+    name: Deploy to Railway
+    needs: build-and-test
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Install Railway CLI
+        run: npm install -g @railway/cli
+
+      - name: Deploy to Railway
+        env:
+          RAILWAY_TOKEN: ${{ secrets.RAILWAY_TOKEN }}
+          RAILWAY_SERVICE_ID: ${{ secrets.RAILWAY_SERVICE_ID }}
+        run: |
+          if [ -n "$RAILWAY_TOKEN" ] && [ -n "$RAILWAY_SERVICE_ID" ]; then
+            railway up --service "$RAILWAY_SERVICE_ID" --ci
+          else
+            echo "CI checks passed! Configure RAILWAY_TOKEN and RAILWAY_SERVICE_ID repository secrets to enable live deploy."
+          fi

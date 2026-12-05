@@ -1,0 +1,53 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "FitnessClub.WebApi", "FitnessClub.WebApi", "{27D82A7B-CF49-5F07-E8A0-21F7C6F4EDEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LW4.FitnessClub", "FitnessClub.WebApi\LW4.FitnessClub.csproj", "{A4812254-B0DC-4560-8BD3-A92DA961DD00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FitnessClub.UnitTests", "FitnessClub.UnitTests\FitnessClub.UnitTests.csproj", "{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Debug|x64.Build.0 = Debug|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Debug|x86.Build.0 = Debug|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Release|x64.ActiveCfg = Release|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Release|x64.Build.0 = Release|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Release|x86.ActiveCfg = Release|Any CPU
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00}.Release|x86.Build.0 = Release|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Debug|x64.Build.0 = Debug|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Debug|x86.Build.0 = Debug|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Release|x64.ActiveCfg = Release|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Release|x64.Build.0 = Release|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Release|x86.ActiveCfg = Release|Any CPU
+		{ACBDDDC6-72DD-4CCC-8F87-A1AAC72262B4}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A4812254-B0DC-4560-8BD3-A92DA961DD00} = {27D82A7B-CF49-5F07-E8A0-21F7C6F4EDEC}
+	EndGlobalSection
+EndGlobal
